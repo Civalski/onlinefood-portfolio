@@ -2,6 +2,8 @@
 
 > Uma vitrine técnica fictícia inspirada no fluxo de pedidos de restaurantes. Este repositório não contém o produto operacional, dados reais, infraestrutura ou integrações comerciais.
 
+O produto OnlineFood pode ser conhecido em [onlinefood.com.br](https://onlinefood.com.br). Este repositório público exibe somente uma demonstração de portfólio independente, com dados fictícios.
+
 ## O que está demonstrado
 
 - Cardápio responsivo de um restaurante fictício;
